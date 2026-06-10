@@ -1,0 +1,30 @@
+Pronađi stranicu: Default.aspx
+
+Desni klik na Default.aspx: Set As Start Page
+
+Desni klik na ime projekta Publish
+
+Izaberi opciju:
+
+Folder
+
+Lokacija:  Desktop\pomocni-folder
+
+Proveri podešavanja:
+
+Delete existing files: false
+
+Configuration: Release
+
+Klikni Publish
+
+Sačekaj da se publish završi.
+Otvori folder na Desktopu i proveri da li su unutra fajlovi aplikacije.
+
+Ako folder više nije prazan, prebaci ga na lokaciju C:\inetpub\wwwroot
+
+Udji na IIS, zatim na levoj strani nadji Sites. Desni klik new website. Proveri slobodne portove. Preporuka 88, 8080, 8888...
+
+Ime sajta neka bude logicno, dodaj port koji nije zauzet, fizički put npr C:\inetpub\wwwroot\pomocni-folder
+
+Nakon toga sa desne strane nadji Browse*: 8888 (http) i klikni za pokretanje sajta
